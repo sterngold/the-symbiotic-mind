@@ -25,7 +25,7 @@
     "markdown-it-anchor": "^10.1.0",
     "markdown-it-footnote": "^4.0.0",
     "pagefind": "^1.6.0",
-    "satori": "^0.63.2"
+    "satori": "^0.64.3"
   },
   "overrides": {
     "gray-matter": {
