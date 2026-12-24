@@ -16,8 +16,8 @@
     "clean:site": "node -e \"require('fs').rmSync('_site',{recursive:true,force:true})\""
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
-    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
     "@resvg/resvg-js": "^2.6.2",
     "luxon": "^3.5.0",
